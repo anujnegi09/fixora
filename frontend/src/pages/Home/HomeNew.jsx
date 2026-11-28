@@ -39,6 +39,13 @@ const benefits = [
   { icon: MapPin, title: "Close to home", text: "Discover skilled professionals serving your neighborhood." },
 ];
 
+const howItWorks = [
+  { step: "01", icon: Search, title: "Find a service", text: "Search for the help you need and discover professionals near you." },
+  { step: "02", icon: Star, title: "Choose a professional", text: "Compare ratings, reviews, pricing, and availability with confidence." },
+  { step: "03", icon: Wrench, title: "Book your service", text: "Choose an instant visit or schedule a time that works for you." },
+  { step: "04", icon: CheckCircle2, title: "Get it done", text: "Connect with your provider, complete the job, and share your experience." },
+];
+
 const HomeNew = () => {
   const navigate = useNavigate();
   const [search, setSearch] = useState("");
@@ -59,6 +66,7 @@ const HomeNew = () => {
 
       gsap.from(".landing-category", { scrollTrigger: { trigger: ".landing-categories", start: "top 78%", once: true }, opacity: 0, y: 28, scale: 0.97, duration: 0.6, stagger: 0.09, ease: "power3.out" });
       gsap.from(".landing-benefit", { scrollTrigger: { trigger: ".landing-benefits", start: "top 78%", once: true }, opacity: 0, y: 24, duration: 0.6, stagger: 0.14, ease: "power3.out" });
+      gsap.from(".landing-how-card", { scrollTrigger: { trigger: ".landing-how", start: "top 78%", once: true }, opacity: 0, y: 24, duration: 0.6, stagger: 0.12, ease: "power3.out" });
       gsap.from(".landing-cta", { scrollTrigger: { trigger: ".landing-cta", start: "top 86%", once: true }, opacity: 0, y: 24, scale: 0.98, duration: 0.7, ease: "power3.out" });
     }, landingRef);
 
@@ -123,6 +131,20 @@ const HomeNew = () => {
 
         <section className="landing-benefits border-y border-slate-200 bg-white px-5 py-16 sm:px-8 lg:px-12 lg:py-20">
           <div className="mx-auto max-w-7xl"><div className="max-w-2xl"><p className="text-sm font-bold uppercase tracking-[.2em] text-[#7a583e]">Why Fixora</p><h2 className="mt-3 text-3xl font-bold tracking-tight sm:text-4xl">A simpler way to get things done.</h2><p className="mt-4 leading-7 text-slate-600">Everything is designed to help you make a confident choice and keep the whole service journey in one place.</p></div><div className="mt-12 grid gap-5 md:grid-cols-3">{benefits.map((benefit) => { const Icon = benefit.icon; return <div key={benefit.title} className="landing-benefit rounded-3xl bg-[#f7f9fc] p-7"><div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#eadfd3] text-[#7a583e]"><Icon size={24} /></div><h3 className="mt-6 text-xl font-bold">{benefit.title}</h3><p className="mt-3 leading-7 text-slate-600">{benefit.text}</p></div>; })}</div></div>
+        </section>
+
+        <section className="landing-how bg-[#f3f0ea] px-5 py-16 sm:px-8 lg:px-12 lg:py-24">
+          <div className="mx-auto max-w-7xl">
+            <div className="mx-auto max-w-2xl text-center">
+              <p className="text-sm font-bold uppercase tracking-[.2em] text-[#7a583e]">How to use Fixora</p>
+              <h2 className="mt-3 text-3xl font-bold tracking-tight sm:text-4xl">From search to solved</h2>
+              <p className="mt-4 leading-7 text-slate-600">A simple four-step journey to find the right professional and get your job done.</p>
+            </div>
+            <div className="relative mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+              <div className="absolute left-[12%] right-[12%] top-10 hidden h-px bg-[#d8c2aa] lg:block" />
+              {howItWorks.map((item) => { const Icon = item.icon; return <div key={item.step} className="landing-how-card relative rounded-3xl border border-[#eadfd3] bg-[#fbfaf7] p-7 shadow-sm"><div className="relative z-10 flex h-12 w-12 items-center justify-center rounded-2xl bg-[#eadfd3] text-[#6f4f38]"><Icon size={22} /></div><span className="mt-6 block text-xs font-bold uppercase tracking-[.18em] text-[#a17b5b]">Step {item.step}</span><h3 className="mt-2 text-xl font-bold text-slate-900">{item.title}</h3><p className="mt-3 leading-7 text-slate-600">{item.text}</p></div>; })}
+            </div>
+          </div>
         </section>
 
         <section className="px-5 py-16 sm:px-8 lg:px-12 lg:py-24"><div className="landing-cta mx-auto flex max-w-7xl flex-col items-start justify-between gap-8 rounded-[2rem] bg-[#6f4f38] px-7 py-10 text-white sm:px-12 lg:flex-row lg:items-center"><div><p className="text-sm font-bold uppercase tracking-[.2em] text-[#f3e8dc]">Have a skill to share?</p><h2 className="mt-3 max-w-xl text-3xl font-bold sm:text-4xl">Turn your expertise into a local business.</h2><p className="mt-4 max-w-xl leading-7 text-[#f3e8dc]">Create your provider profile, showcase your services, and meet customers who need your help.</p></div><button type="button" onClick={() => navigate("/become-provider")} className="flex shrink-0 items-center gap-2 rounded-xl bg-[#f3e8dc] px-6 py-3 font-bold text-[#4d3525] transition hover:bg-white">Become a provider <ArrowRight size={18} /></button></div></section>

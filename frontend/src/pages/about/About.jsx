@@ -19,21 +19,21 @@ import { useNavigate } from "react-router-dom";
 const About = () => {
     const navigate = useNavigate();
   return (
-    <div className="min-h-screen bg-white text-slate-800 mt-10">
+    <div className="min-h-screen bg-[#f3f0ea] text-slate-800 mt-10">
 
       {/* ================= HERO ================= */}
-      <section className="bg-gradient-to-br from-violet-50 via-white to-blue-50">
+      <section className="bg-gradient-to-br from-[#eadfd3] via-[#fbfaf7] to-[#edf0ee]">
         <div className="mx-auto max-w-7xl px-6 py-24 lg:px-8">
           <div className="mx-auto max-w-4xl text-center">
 
-            <span className="inline-flex items-center rounded-full bg-violet-100 px-4 py-2 text-sm font-semibold text-violet-700">
+              <span className="inline-flex items-center rounded-full bg-[#a18b73] px-4 py-2 text-sm font-semibold text-white">
               <FaMapMarkerAlt className="mr-2" />
               Your Local Service Platform
             </span>
 
             <h1 className="mt-6 text-4xl font-bold tracking-tight text-slate-900 sm:text-5xl lg:text-6xl">
               Making Local Services
-              <span className="block text-violet-600">
+              <span className="block text-[#6F665D]">
                 Simple & Reliable
               </span>
             </h1>
@@ -53,7 +53,7 @@ const About = () => {
         <div className="grid items-center gap-12 lg:grid-cols-2">
 
           <div>
-            <p className="font-semibold uppercase tracking-wider text-violet-600">
+            <p className="font-semibold uppercase tracking-wider text-[#6F665D]">
               Our Story
             </p>
 
@@ -79,7 +79,7 @@ const About = () => {
           </div>
 
           <div className="grid grid-cols-2 gap-5">
-            <div className="rounded-2xl bg-violet-50 p-6">
+            <div className="rounded-2xl bg-[#e6dfd7] p-6">
               <FaUsers className="text-3xl text-violet-600" />
               <h3 className="mt-4 text-xl font-bold text-slate-900">
                 For Everyone
@@ -89,7 +89,7 @@ const About = () => {
               </p>
             </div>
 
-            <div className="rounded-2xl bg-blue-50 p-6">
+            <div className="rounded-2xl bg-[#edf0ee] p-6">
               <FaMapMarkerAlt className="text-3xl text-blue-600" />
               <h3 className="mt-4 text-xl font-bold text-slate-900">
                 Local
@@ -99,7 +99,7 @@ const About = () => {
               </p>
             </div>
 
-            <div className="rounded-2xl bg-amber-50 p-6">
+            <div className="rounded-2xl bg-[#f3e8dc] p-6">
               <FaStar className="text-3xl text-amber-500" />
               <h3 className="mt-4 text-xl font-bold text-slate-900">
                 Trusted
@@ -109,7 +109,7 @@ const About = () => {
               </p>
             </div>
 
-            <div className="rounded-2xl bg-green-50 p-6">
+            <div className="rounded-2xl bg-[#edf0ee] p-6">
               <FaBolt className="text-3xl text-green-600" />
               <h3 className="mt-4 text-xl font-bold text-slate-900">
                 Convenient
@@ -125,11 +125,11 @@ const About = () => {
 
 
       {/* ================= WHAT WE SOLVE ================= */}
-      <section className="bg-slate-50">
+      <section className="bg-[#f3f0ea]">
         <div className="mx-auto max-w-7xl px-6 py-20 lg:px-8">
 
           <div className="mx-auto max-w-2xl text-center">
-            <p className="font-semibold uppercase tracking-wider text-violet-600">
+            <p className="font-semibold uppercase tracking-wider text-[#6F665D]">
               What We Solve
             </p>
 
@@ -140,7 +140,7 @@ const About = () => {
 
           <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
 
-            <div className="rounded-2xl bg-white p-7 shadow-sm">
+              <div className="rounded-2xl bg-[#fbfaf7] p-7 shadow-sm">
               <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-violet-100 text-violet-600">
                 <FaSearch />
               </div>
@@ -155,8 +155,8 @@ const About = () => {
               </p>
             </div>
 
-            <div className="rounded-2xl bg-white p-7 shadow-sm">
-              <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-blue-100 text-blue-600">
+              <div className="rounded-2xl bg-[#fbfaf7] p-7 shadow-sm">
+              <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#edf0ee] text-blue-600">
                 <FaMapMarkerAlt />
               </div>
 
@@ -170,7 +170,7 @@ const About = () => {
               </p>
             </div>
 
-            <div className="rounded-2xl bg-white p-7 shadow-sm">
+              <div className="rounded-2xl bg-[#fbfaf7] p-7 shadow-sm">
               <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-green-100 text-green-600">
                 <FaCalendarCheck />
               </div>
@@ -185,7 +185,7 @@ const About = () => {
               </p>
             </div>
 
-            <div className="rounded-2xl bg-white p-7 shadow-sm">
+              <div className="rounded-2xl bg-[#fbfaf7] p-7 shadow-sm">
               <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-amber-100 text-amber-600">
                 <FaUsers />
               </div>
@@ -207,9 +207,9 @@ const About = () => {
 
       {/* ================= MISSION ================= */}
       <section className="mx-auto max-w-7xl px-6 py-20 lg:px-8">
-        <div className="rounded-3xl bg-violet-600 px-8 py-16 text-center text-white sm:px-16">
+        <div className="rounded-3xl bg-[#6f4f38] px-8 py-16 text-center text-white sm:px-16">
 
-          <p className="font-semibold uppercase tracking-wider text-violet-200">
+          <p className="font-semibold uppercase tracking-wider text-white">
             Our Mission
           </p>
 
@@ -217,7 +217,7 @@ const About = () => {
             Empower Local Skills. Simplify Everyday Life.
           </h2>
 
-          <p className="mx-auto mt-6 max-w-2xl leading-7 text-violet-100">
+          <p className="mx-auto mt-6 max-w-2xl leading-7 text-white">
             We are building a trusted local service ecosystem where customers
             can easily find the help they need and service providers can grow
             their opportunities.
@@ -228,11 +228,11 @@ const About = () => {
 
 
       {/* ================= HOW IT WORKS ================= */}
-      <section className="bg-slate-50">
+      <section className="bg-[#f3f0ea]">
         <div className="mx-auto max-w-7xl px-6 py-20 lg:px-8">
 
           <div className="text-center">
-            <p className="font-semibold uppercase tracking-wider text-violet-600">
+            <p className="font-semibold uppercase tracking-wider text-[#6F665D]">
               How Fixora Works
             </p>
 
@@ -277,9 +277,9 @@ const About = () => {
             ].map((step) => (
               <div
                 key={step.number}
-                className="relative rounded-2xl bg-white pt-3 px-5 pb-5 shadow-sm"
+                className="relative rounded-2xl bg-[#fbfaf7] pt-3 px-5 pb-5 shadow-sm"
               >
-                <div className="mt-5 flex h-12 w-12 items-center justify-center rounded-xl bg-violet-100 text-violet-600">
+                <div className="mt-5 flex h-12 w-12 items-center justify-center rounded-xl bg-[#A65D3B] text-white">
                   {step.icon}
                 </div>
 
@@ -304,9 +304,9 @@ const About = () => {
         <div className="grid gap-8 lg:grid-cols-2">
 
           {/* Customers */}
-          <div className="rounded-3xl border border-slate-200 bg-white p-8 shadow-sm sm:p-10">
+              <div className="rounded-3xl border border-slate-200 bg-[#fbfaf7] p-8 shadow-sm sm:p-10">
 
-            <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-violet-100 text-violet-600">
+            <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-[#6f4f38] text-white ">
               <FaUsers size={22} />
             </div>
 
@@ -342,9 +342,9 @@ const About = () => {
 
 
           {/* Providers */}
-          <div className="rounded-3xl bg-slate-900 p-8 text-white shadow-sm sm:p-10">
+          <div className="rounded-3xl bg-[#563a26] p-8 text-white shadow-sm sm:p-10">
 
-            <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-violet-500/20 text-violet-400">
+            <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-[#7a6d3b] text-white">
               <FaBolt size={22} />
             </div>
 
@@ -384,11 +384,11 @@ const About = () => {
 
 
       {/* ================= WHY FIXORA ================= */}
-      <section className="bg-slate-50">
+      <section className="bg-[#f3f0ea]">
         <div className="mx-auto max-w-7xl px-6 py-20 lg:px-8">
 
           <div className="mx-auto max-w-2xl text-center">
-            <p className="font-semibold uppercase tracking-wider text-violet-600">
+            <p className="font-semibold uppercase tracking-wider text-[#6F665D]">
               Why Fixora
             </p>
 
@@ -423,9 +423,9 @@ const About = () => {
             ].map((item) => (
               <div
                 key={item.title}
-                className="rounded-2xl bg-white p-7 text-center shadow-sm"
+                className="rounded-2xl bg-[#fbfaf7] p-7 text-center shadow-sm"
               >
-                <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-violet-100 text-violet-600">
+                <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-[#A65D3B] text-white">
                   {item.icon}
                 </div>
 
@@ -448,7 +448,7 @@ const About = () => {
       <section className="mx-auto max-w-4xl px-6 py-20">
 
         <div className="text-center">
-          <p className="font-semibold uppercase tracking-wider text-violet-600">
+          <p className="font-semibold uppercase tracking-wider text-[#6F665D]">
             FAQ
           </p>
 
@@ -483,7 +483,7 @@ const About = () => {
           ].map((faq) => (
             <div
               key={faq.question}
-              className="rounded-2xl border border-slate-200 bg-white p-6"
+              className="rounded-2xl border border-slate-200 bg-[#fbfaf7] p-6"
             >
               <h3 className="font-bold text-slate-900">
                 {faq.question}
@@ -498,7 +498,7 @@ const About = () => {
         </div>
 
         <div className="mt-8 text-center">
-          <button className="font-semibold text-violet-600 hover:text-violet-700">
+          <button className="font-semibold text-[#6F665D] hover:text-[#493d31]">
             View All FAQs →
           </button>
         </div>
@@ -507,13 +507,13 @@ const About = () => {
 
 
       {/* ================= CONTACT ================= */}
-      <section className="bg-violet-50">
+      <section className="bg-[#eadfd3]">
         <div className="mx-auto max-w-7xl px-6 py-20 lg:px-8">
 
           <div className="grid gap-12 lg:grid-cols-2 lg:items-center">
 
             <div>
-              <p className="font-semibold uppercase tracking-wider text-violet-600">
+              <p className="font-semibold uppercase tracking-wider text-[#6F665D]">
                 Contact & Support
               </p>
 
@@ -527,7 +527,7 @@ const About = () => {
                 here to help.
               </p>
 
-              <button className="mt-7 flex items-center gap-2 rounded-xl bg-violet-600 px-6 py-3 font-semibold text-white transition hover:bg-violet-700">
+              <button className="mt-7 flex items-center gap-2 rounded-xl bg-[#A65D3B] text-white  px-6 py-3 font-semibold  transition hover:bg-[#87482F]">
                 Contact Support
                 <FaArrowRight size={14} />
               </button>
@@ -536,8 +536,8 @@ const About = () => {
 
             <div className="grid gap-5 sm:grid-cols-2">
 
-              <div className="rounded-2xl bg-white p-6 shadow-sm">
-                <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-violet-100 text-violet-600">
+              <div className="rounded-2xl bg-[#fbfaf7] p-6 shadow-sm">
+                <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-violet-100 text--[#6F665D]">
                   <FaPhoneAlt />
                 </div>
 
@@ -546,7 +546,7 @@ const About = () => {
                 </h3>
 
                 <p className="mt-2 text-sm text-slate-600">
-                  +91 XXXXX XXXXX
+                  +91 8267055378
                 </p>
 
                 <p className="mt-1 text-xs text-slate-400">
@@ -555,8 +555,8 @@ const About = () => {
               </div>
 
 
-              <div className="rounded-2xl bg-white p-6 shadow-sm">
-                <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-blue-100 text-blue-600">
+              <div className="rounded-2xl bg-[#fbfaf7] p-6 shadow-sm">
+                <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#edf0ee] text-blue-400">
                   <FaEnvelope />
                 </div>
 
@@ -574,7 +574,7 @@ const About = () => {
               </div>
 
 
-              <div className="rounded-2xl bg-white p-6 shadow-sm">
+              <div className="rounded-2xl bg-[#fbfaf7] p-6 shadow-sm">
                 <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-green-100 text-green-600">
                   <FaMapMarkerAlt />
                 </div>
@@ -593,7 +593,7 @@ const About = () => {
               </div>
 
 
-              <div className="rounded-2xl bg-white p-6 shadow-sm">
+              <div className="rounded-2xl bg-[#fbfaf7] p-6 shadow-sm">
                 <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-amber-100 text-amber-600">
                   <FaClock />
                 </div>
@@ -619,7 +619,7 @@ const About = () => {
 
 
       {/* ================= FINAL CTA ================= */}
-      <section className="bg-[#FFFFFF] m-20">
+      <section className="bg-[#f3f0ea] m-20">
         <div className="mx-auto max-w-5xl px-6 py-20 text-center">
 
           <h2 className="text-3xl font-bold text-black sm:text-4xl">
@@ -632,13 +632,13 @@ const About = () => {
           </p>
 
           <div className="mt-8 flex flex-wrap justify-center gap-4">
-              <button className="flex items-center gap-2 rounded-xl bg-violet-600 px-6 py-3 font-semibold text-white transition hover:bg-violet-700"
+              <button className="flex items-center gap-2 rounded-xl bg-[#A65D3B] px-6 py-3 font-semibold text-white transition hover:bg-violet-700"
                onClick={() => navigate("/services")}>
                 Find a Service
                 <FaArrowRight size={14} />
               </button>
 
-              <button className="rounded-xl border border-slate-300 bg-white px-6 py-3 font-semibold text-slate-700 transition hover:border-violet-400 hover:text-violet-600"
+              <button className="rounded-xl border border-slate-300 bg-[#fbfaf7] px-6 py-3 font-semibold text-slate-700 transition hover:border-violet-400 hover:text-violet-600"
               onClick={() => navigate("/become-provider")}>
                 Become a Provider
               </button>
